@@ -1,0 +1,439 @@
+[
+  {
+    "title": "Why do we use the <br> element in HTML?",
+    "answers": ["To insert a line break", "To add a paragraph", "To bold text", "To create a list"],
+    "right_answer": "To insert a line break"
+  },
+  {
+    "title": "Which HTML tag is used to create a paragraph?",
+    "answers": ["<para>", "<p>", "<text>", "<paragraph>"],
+    "right_answer": "<p>"
+  },
+  {
+    "title": "Which HTML tag is used for the largest heading?",
+    "answers": ["<heading>", "<h6>", "<h1>", "<head>"],
+    "right_answer": "<h1>"
+  },
+  {
+    "title": "Which attribute is used in <img> to specify the image source?",
+    "answers": ["href", "src", "link", "ref"],
+    "right_answer": "src"
+  },
+  {
+    "title": "Which attribute is used to define inline styles?",
+    "answers": ["style", "css", "design", "inline"],
+    "right_answer": "style"
+  },
+  {
+    "title": "Which HTML tag is used to create a hyperlink?",
+    "answers": ["<link>", "<ref>", "<a>", "<href>"],
+    "right_answer": "<a>"
+  },
+  {
+    "title": "Which CSS property changes the text color?",
+    "answers": ["font", "color", "background", "text-style"],
+    "right_answer": "color"
+  },
+  {
+    "title": "Which CSS property changes the background color?",
+    "answers": ["background-color", "color", "bg-style", "background-text"],
+    "right_answer": "background-color"
+  },
+  {
+    "title": "What does CSS stand for?",
+    "answers": ["Computer Styling Structure", "Creative Style Syntax", "Cascading Style Sheets", "Colorful Style System"],
+    "right_answer": "Cascading Style Sheets"
+  },
+  {
+    "title": "Where do we write JavaScript inside HTML?",
+    "answers": ["<js>", "<javascript>", "<script>", "<code>"],
+    "right_answer": "<script>"
+  },
+
+  {
+    "title": "Which symbol is used for comments in JavaScript?",
+    "answers": ["/* comment */", "// comment", "<!-- comment -->", "# comment"],
+    "right_answer": "// comment"
+  },
+  {
+    "title": "How do you create a function in JavaScript?",
+    "answers": ["create function()", "function myFunction()", "make function()", "function:myFunction()"],
+    "right_answer": "function myFunction()"
+  },
+  {
+    "title": "Which operator is used to assign a value?",
+    "answers": ["==", "=", "===", "--"],
+    "right_answer": "="
+  },
+  {
+    "title": "Which operator checks both value and type?",
+    "answers": ["==", "=", "!==", "==="],
+    "right_answer": "==="
+  },
+  {
+    "title": "How do you declare a variable in JavaScript?",
+    "answers": ["variable x", "var x", "v x", "new x"],
+    "right_answer": "var x"
+  },
+  {
+    "title": "Which keyword declares a constant variable?",
+    "answers": ["static", "let", "const", "fixed"],
+    "right_answer": "const"
+  },
+  {
+    "title": "Which JavaScript method logs data to the console?",
+    "answers": ["print()", "log.console()", "console.log()", "write.console()"],
+    "right_answer": "console.log()"
+  },
+  {
+    "title": "Which type of file stores styling rules?",
+    "answers": ["HTML", "JS", "CSS", "JSON"],
+    "right_answer": "CSS"
+  },
+  {
+    "title": "Which tag is used to link CSS to HTML?",
+    "answers": ["<style>", "<css>", "<script>", "<link>"],
+    "right_answer": "<link>"
+  },
+  {
+    "title": "Which attribute in <link> defines the CSS file path?",
+    "answers": ["src", "path", "ref", "href"],
+    "right_answer": "href"
+  },
+
+  {
+    "title": "Which display mode puts elements on a new line?",
+    "answers": ["inline", "flex", "block", "none"],
+    "right_answer": "block"
+  },
+  {
+    "title": "Which display mode places elements side by side?",
+    "answers": ["block", "inline", "absolute", "grid"],
+    "right_answer": "inline"
+  },
+  {
+    "title": "Which CSS property controls the font size?",
+    "answers": ["font-weight", "font-size", "text-style", "size"],
+    "right_answer": "font-size"
+  },
+  {
+    "title": "Which CSS property controls the element spacing from outside?",
+    "answers": ["padding", "margin", "gap", "distance"],
+    "right_answer": "margin"
+  },
+  {
+    "title": "Which CSS property controls the spacing inside the element?",
+    "answers": ["padding", "margin", "inside-space", "gap"],
+    "right_answer": "padding"
+  },
+  {
+    "title": "Which HTML tag creates an unordered list?",
+    "answers": ["<ul>", "<ol>", "<li>", "<list>"],
+    "right_answer": "<ul>"
+  },
+  {
+    "title": "Which HTML tag defines a list item?",
+    "answers": ["<item>", "<i>", "<li>", "<ul>"],
+    "right_answer": "<li>"
+  },
+  {
+    "title": "Which HTML tag creates a table?",
+    "answers": ["<table>", "<tr>", "<td>", "<tb>"],
+    "right_answer": "<table>"
+  },
+  {
+    "title": "Which HTML tag creates a table row?",
+    "answers": ["<row>", "<td>", "<tr>", "<rt>"],
+    "right_answer": "<tr>"
+  },
+  {
+    "title": "Which HTML tag creates table data (cell)?",
+    "answers": ["<tc>", "<tn>", "<td>", "<cell>"],
+    "right_answer": "<td>"
+  },
+
+  {
+    "title": "Which CSS property sets a border?",
+    "answers": ["outline", "edge", "border", "padding"],
+    "right_answer": "border"
+  },
+  {
+    "title": "Which CSS property sets rounded corners?",
+    "answers": ["round", "corner-radius", "border-radius", "radius"],
+    "right_answer": "border-radius"
+  },
+  {
+    "title": "Which JavaScript method selects an HTML element?",
+    "answers": ["getValue()", "console()", "getElementById()", "selector()"],
+    "right_answer": "getElementById()"
+  },
+  {
+    "title": "Which method returns all selected elements?",
+    "answers": ["querySelector()", "getAll()", "querySelectorAll()", "selector()"],
+    "right_answer": "querySelectorAll()"
+  },
+  {
+    "title": "What keyword opens a block of code in JS?",
+    "answers": ["(", "[", "{", "<"],
+    "right_answer": "{"
+  },
+  {
+    "title": "How do you write an if statement?",
+    "answers": ["if condition", "if()", "if(condition)", "if:condition"],
+    "right_answer": "if(condition)"
+  },
+  {
+    "title": "Which loop repeats code a fixed number of times?",
+    "answers": ["foreach", "for", "loop", "while"],
+    "right_answer": "for"
+  },
+  {
+    "title": "Which loop repeats until a condition becomes false?",
+    "answers": ["for", "repeat", "while", "foreach"],
+    "right_answer": "while"
+  },
+  {
+    "title": "Which JS data type holds text?",
+    "answers": ["string", "number", "boolean", "integer"],
+    "right_answer": "string"
+  },
+  {
+    "title": "Which JS keyword defines a block-scoped variable?",
+    "answers": ["var", "let", "const", "define"],
+    "right_answer": "let"
+  },
+
+  {
+    "title": "Which HTML attribute makes an input required?",
+    "answers": ["mandatory", "must", "required", "validate"],
+    "right_answer": "required"
+  },
+  {
+    "title": "Which attribute hides input characters?",
+    "answers": ["hidden", "type='password'", "invisible", "protected"],
+    "right_answer": "type='password'"
+  },
+  {
+    "title": "Which input type is used for selecting a file?",
+    "answers": ["file-select", "type='file'", "upload", "document"],
+    "right_answer": "type='file'"
+  },
+  {
+    "title": "Which input type creates a checkbox?",
+    "answers": ["check", "type='checkbox'", "option", "tick"],
+    "right_answer": "type='checkbox'"
+  },
+  {
+    "title": "Which input type creates a radio button?",
+    "answers": ["choose", "type='radio'", "type='button'", "circle-select"],
+    "right_answer": "type='radio'"
+  },
+
+  {
+    "title": "Which CSS unit is relative to font size?",
+    "answers": ["px", "cm", "em", "%"],
+    "right_answer": "em"
+  },
+  {
+    "title": "Which CSS unit is fixed?",
+    "answers": ["px", "em", "%", "vw"],
+    "right_answer": "px"
+  },
+  {
+    "title": "Which selector targets a class?",
+    "answers": [".class", "#class", "class", "<class>"],
+    "right_answer": ".class"
+  },
+  {
+    "title": "Which selector targets an ID?",
+    "answers": ["#id", ".id", "id", "@id"],
+    "right_answer": "#id"
+  },
+  {
+    "title": "Which selector targets an HTML element?",
+    "answers": ["##element", "$element", "element", "tag"],
+    "right_answer": "element"
+  },
+
+  {
+    "title": "Which CSS property centers text?",
+    "answers": ["text-center", "align", "text-align", "font-align"],
+    "right_answer": "text-align"
+  },
+  {
+    "title": "Which CSS property makes text bold?",
+    "answers": ["font-style", "font-bold", "font-weight", "text-style"],
+    "right_answer": "font-weight"
+  },
+  {
+    "title": "Which CSS property changes font type?",
+    "answers": ["font-family", "font-type", "type", "family"],
+    "right_answer": "font-family"
+  },
+  {
+    "title": "What does DOM stand for?",
+    "answers": ["Dynamic Object Model", "Document Object Model", "Direct Order Module", "Data Object Mapping"],
+    "right_answer": "Document Object Model"
+  },
+  {
+    "title": "Which JS function displays an alert box?",
+    "answers": ["alert()", "show()", "popup()", "notify()"],
+    "right_answer": "alert()"
+  },
+
+  {
+    "title": "Which HTML element is semantic?",
+    "answers": ["<div>", "<span>", "<header>", "<container>"],
+    "right_answer": "<header>"
+  },
+  {
+    "title": "Which element represents a footer?",
+    "answers": ["<bottom>", "<foot>", "<footer>", "<end>"],
+    "right_answer": "<footer>"
+  },
+  {
+    "title": "Which element defines navigation?",
+    "answers": ["<nav>", "<go>", "<menu>", "<routes>"],
+    "right_answer": "<nav>"
+  },
+  {
+    "title": "Which element defines main content?",
+    "answers": ["<section>", "<main>", "<body>", "<article>"],
+    "right_answer": "<main>"
+  },
+  {
+    "title": "Which HTML element embeds videos?",
+    "answers": ["<multimedia>", "<video>", "<media>", "<watch>"],
+    "right_answer": "<video>"
+  },
+
+  {
+    "title": "Which attribute auto-plays video?",
+    "answers": ["run", "play", "autoplay", "auto"],
+    "right_answer": "autoplay"
+  },
+  {
+    "title": "Which attribute mutes video?",
+    "answers": ["silent", "quiet", "mute", "muted"],
+    "right_answer": "muted"
+  },
+  {
+    "title": "Which tag is used for audio?",
+    "answers": ["<media>", "<audio>", "<sound>", "<music>"],
+    "right_answer": "<audio>"
+  },
+  {
+    "title": "Which JSON format is correct?",
+    "answers": ["{key:value}", "{'key':'value'}", "{\"key\": \"value\"}", "(key:value)"],
+    "right_answer": "{\"key\": \"value\"}"
+  },
+  {
+    "title": "Which JSON data type is allowed?",
+    "answers": ["date", "string", "function", "undefined"],
+    "right_answer": "string"
+  },
+
+  {
+    "title": "Which keyword stops a loop?",
+    "answers": ["stop", "exit", "break", "return"],
+    "right_answer": "break"
+  },
+  {
+    "title": "Which keyword skips one loop iteration?",
+    "answers": ["skip", "continue", "ignore", "stop"],
+    "right_answer": "continue"
+  },
+  {
+    "title": "What does NaN mean?",
+    "answers": ["Not a Name", "Not a Null", "Not a Number", "No active Name"],
+    "right_answer": "Not a Number"
+  },
+  {
+    "title": "Which method converts a string to a number?",
+    "answers": ["string()", "number()", "parseInt()", "toNumber()"],
+    "right_answer": "parseInt()"
+  },
+  {
+    "title": "Which method converts JSON to an object?",
+    "answers": ["JSON.decode()", "JSON.object()", "JSON.parse()", "parseJSON()"],
+    "right_answer": "JSON.parse()"
+  },
+
+  {
+    "title": "Which method converts an object to JSON?",
+    "answers": ["JSON.parse()", "object.toJSON()", "JSON.stringify()", "toString()"],
+    "right_answer": "JSON.stringify()"
+  },
+  {
+    "title": "Which HTML tag contains metadata?",
+    "answers": ["<body>", "<main>", "<meta>", "<head>"],
+    "right_answer": "<head>"
+  },
+  {
+    "title": "Which tag loads JavaScript from an external file?",
+    "answers": ["<script href='...'>", "<script src='...'>", "<js>", "<import>"],
+    "right_answer": "<script src='...'>"
+  },
+  {
+    "title": "Which event runs when a button is clicked?",
+    "answers": ["onchange", "onclick", "onload", "onsubmit"],
+    "right_answer": "onclick"
+  },
+  {
+    "title": "Which event runs when a page finishes loading?",
+    "answers": ["onstart", "onbegin", "onload", "onshow"],
+    "right_answer": "onload"
+  },
+
+  {
+    "title": "Which tag creates a form?",
+    "answers": ["<form>", "<input>", "<container>", "<data>"],
+    "right_answer": "<form>"
+  },
+  {
+    "title": "Which input type is used for email?",
+    "answers": ["type='text'", "type='mail'", "type='email'", "type='input'"],
+    "right_answer": "type='email'"
+  },
+  {
+    "title": "Which method submits a form?",
+    "answers": ["send()", "push()", "submit()", "post()"],
+    "right_answer": "submit()"
+  },
+  {
+    "title": "Which CSS value hides an element?",
+    "answers": ["remove", "hidden", "display: none", "hide"],
+    "right_answer": "display: none"
+  },
+  {
+    "title": "Which CSS property controls element positioning?",
+    "answers": ["position", "display", "align", "place"],
+    "right_answer": "position"
+  },
+
+  {
+    "title": "Which position removes element from document flow?",
+    "answers": ["relative", "fixed", "absolute", "static"],
+    "right_answer": "absolute"
+  },
+  {
+    "title": "Which value makes an element sticky?",
+    "answers": ["sticky", "glue", "hold", "fixed"],
+    "right_answer": "sticky"
+  },
+  {
+    "title": "How do we write a comment in CSS?",
+    "answers": ["// comment", "<!-- comment -->", "/* comment */", "# comment"],
+    "right_answer": "/* comment */"
+  },
+  {
+    "title": "How do we write a comment in HTML?",
+    "answers": ["// comment", "/* comment */", "<!-- comment -->", "# comment"],
+    "right_answer": "<!-- comment -->"
+  },
+  {
+    "title": "How do we write a comment in JavaScript?",
+    "answers": ["/* comment */", "<!-- comment -->", "// comment", "# comment"],
+    "right_answer": "// comment"
+  }
+]

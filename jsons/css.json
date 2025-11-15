@@ -1,0 +1,502 @@
+[
+  {
+    "title": "What does CSS stand for?",
+    "answers": ["Creative Style System", "Cascading Style Sheets", "Colorful Style Sheets", "Computer Style Sheet"],
+    "right_answer": "Cascading Style Sheets"
+  },
+  {
+    "title": "Which HTML tag is used to link an external CSS file?",
+    "answers": ["<style>", "<css>", "<script>", "<link>"],
+    "right_answer": "<link>"
+  },
+  {
+    "title": "Which property is used to change text color?",
+    "answers": ["text-color", "foreground-color", "font-color", "color"],
+    "right_answer": "color"
+  },
+  {
+    "title": "Which CSS property controls the text size?",
+    "answers": ["text-style", "font-style", "text-size", "font-size"],
+    "right_answer": "font-size"
+  },
+  {
+    "title": "Which property is used to change the background color?",
+    "answers": ["bgcolor", "color", "background", "background-color"],
+    "right_answer": "background-color"
+  },
+  {
+    "title": "Which CSS property is used to make text bold?",
+    "answers": ["font-style", "text-decoration", "font-bold", "font-weight"],
+    "right_answer": "font-weight"
+  },
+  {
+    "title": "What is the default position value in CSS?",
+    "answers": ["relative", "fixed", "absolute", "static"],
+    "right_answer": "static"
+  },
+  {
+    "title": "Which CSS property adds space inside an element?",
+    "answers": ["border", "spacing", "margin", "padding"],
+    "right_answer": "padding"
+  },
+  {
+    "title": "Which CSS property adds space outside an element?",
+    "answers": ["space", "border-spacing", "padding", "margin"],
+    "right_answer": "margin"
+  },
+  {
+    "title": "Which property is used to change the font?",
+    "answers": ["font-style", "font-weight", "font-type", "font-family"],
+    "right_answer": "font-family"
+  },
+  {
+    "title": "How do you write a CSS comment?",
+    "answers": ["<!-- comment -->", "# comment", "// comment", "/* comment */"],
+    "right_answer": "/* comment */"
+  },
+  {
+    "title": "Which selector targets all elements on a page?",
+    "answers": [".all", "#all", "body", "*"],
+    "right_answer": "*"
+  },
+  {
+    "title": "Which CSS property controls line spacing?",
+    "answers": ["space-between", "text-space", "line-spacing", "line-height"],
+    "right_answer": "line-height"
+  },
+  {
+    "title": "How to select an element with ID 'header'?",
+    "answers": ["header", "*header", ".header", "#header"],
+    "right_answer": "#header"
+  },
+  {
+    "title": "How to select all elements with class 'box'?",
+    "answers": ["*box", "box", "#box", ".box"],
+    "right_answer": ".box"
+  },
+  {
+    "title": "Which unit is relative to the root font size?",
+    "answers": ["%", "px", "em", "rem"],
+    "right_answer": "rem"
+  },
+  {
+    "title": "Which display value makes elements block-level?",
+    "answers": ["flex", "inline", "grid", "block"],
+    "right_answer": "block"
+  },
+  {
+    "title": "Which property hides an element but keeps its space?",
+    "answers": ["opacity: 0", "hidden: true", "display: none", "visibility: hidden"],
+    "right_answer": "visibility: hidden"
+  },
+  {
+    "title": "Which property is used to make text italic?",
+    "answers": ["text-style", "font-transform", "font-weight", "font-style"],
+    "right_answer": "font-style"
+  },
+  {
+    "title": "Which property controls the border width?",
+    "answers": ["border-style", "border-spacing", "border-size", "border-width"],
+    "right_answer": "border-width"
+  },
+  {
+    "title": "Which property rounds the corners of an element?",
+    "answers": ["radius", "round-corner", "corner-radius", "border-radius"],
+    "right_answer": "border-radius"
+  },
+  {
+    "title": "Which property sets the shadow of an element?",
+    "answers": ["style-shadow", "element-shadow", "shadow", "box-shadow"],
+    "right_answer": "box-shadow"
+  },
+  {
+    "title": "Which property sets text alignment?",
+    "answers": ["font-align", "align", "text-style", "text-align"],
+    "right_answer": "text-align"
+  },
+  {
+    "title": "What is the CSS property for uppercase text?",
+    "answers": ["text-case", "font-case", "text-uppercase", "text-transform"],
+    "right_answer": "text-transform"
+  },
+  {
+    "title": "Which is the correct syntax for a media query?",
+    "answers": ["@responsive (...)", "media{...}", "@device (...)", "@media screen and (...)"],
+    "right_answer": "@media screen and (...)"
+  },
+  {
+    "title": "Which property sets the spacing between letters?",
+    "answers": ["text-gap", "spacing", "letter-space", "letter-spacing"],
+    "right_answer": "letter-spacing"
+  },
+  {
+    "title": "Which unit is relative to the parent element?",
+    "answers": ["%", "px", "rem", "em"],
+    "right_answer": "em"
+  },
+  {
+    "title": "Which property controls the order in flexbox?",
+    "answers": ["position", "index", "flex-order", "order"],
+    "right_answer": "order"
+  },
+  {
+    "title": "Which property turns on flexbox?",
+    "answers": ["layout: flex", "flexbox: on", "flex: true", "display: flex"],
+    "right_answer": "display: flex"
+  },
+  {
+    "title": "Which property defines the gap in grid layout?",
+    "answers": ["space", "grid-spacing", "grid-gap", "gap"],
+    "right_answer": "gap"
+  },
+  {
+    "title": "Which CSS property sets transparency?",
+    "answers": ["visibility", "transparency", "alpha", "opacity"],
+    "right_answer": "opacity"
+  },
+  {
+    "title": "Which CSS function is used for gradients?",
+    "answers": ["bg-gradient()", "color-mix()", "gradient()", "linear-gradient()"],
+    "right_answer": "linear-gradient()"
+  },
+  {
+    "title": "Which value makes an element inline-level?",
+    "answers": ["block", "flex", "inline-block", "inline"],
+    "right_answer": "inline"
+  },
+  {
+    "title": "Which CSS property controls animation duration?",
+    "answers": ["speed", "animation-time", "duration", "animation-duration"],
+    "right_answer": "animation-duration"
+  },
+  {
+    "title": "Which property sets space between lines in paragraphs?",
+    "answers": ["spacing", "paragraph-space", "line-spacing", "line-height"],
+    "right_answer": "line-height"
+  },
+  {
+    "title": "Which CSS property sets the cursor shape?",
+    "answers": ["pointer", "cursor-style", "mouse", "cursor"],
+    "right_answer": "cursor"
+  },
+  {
+    "title": "Which CSS property defines the list marker style?",
+    "answers": ["bullet-type", "marker-style", "list-type", "list-style-type"],
+    "right_answer": "list-style-type"
+  },
+  {
+    "title": "Which CSS property makes an element float?",
+    "answers": ["layout", "display", "position", "float"],
+    "right_answer": "float"
+  },
+  {
+    "title": "Which CSS function is used for RGB colors?",
+    "answers": ["hex()", "rgba()", "color()", "rgb()"],
+    "right_answer": "rgb()"
+  },
+  {
+    "title": "Which property clears floating elements?",
+    "answers": ["reset", "position", "float", "clear"],
+    "right_answer": "clear"
+  },
+  {
+    "title": "Which property controls the space between words?",
+    "answers": ["text-gap", "spacing", "word-gap", "word-spacing"],
+    "right_answer": "word-spacing"
+  },
+  {
+    "title": "Which property sets text shadow?",
+    "answers": ["text-effect", "font-shadow", "shadow", "text-shadow"],
+    "right_answer": "text-shadow"
+  },
+  {
+    "title": "Which property is used to underline text?",
+    "answers": ["font-style", "text-align", "underline", "text-decoration"],
+    "right_answer": "text-decoration"
+  },
+  {
+    "title": "Which property controls the z-index?",
+    "answers": ["stack-order", "z", "index", "z-index"],
+    "right_answer": "z-index"
+  },
+  {
+    "title": "Which CSS property controls element width?",
+    "answers": ["max-size", "element-width", "size", "width"],
+    "right_answer": "width"
+  },
+  {
+    "title": "Which property is used to set max-width?",
+    "answers": ["limit-width", "width-max", "max", "max-width"],
+    "right_answer": "max-width"
+  },
+  {
+    "title": "Which property is used to repeat a background image?",
+    "answers": ["repeat-style", "image-repeat", "bg-repeat", "background-repeat"],
+    "right_answer": "background-repeat"
+  },
+  {
+    "title": "Which CSS property changes the mouse pointer to a hand?",
+    "answers": ["mouse-pointer", "pointer", "cursor: hand", "cursor: pointer"],
+    "right_answer": "cursor: pointer"
+  },
+  {
+    "title": "Which CSS property makes text lowercase?",
+    "answers": ["text-format", "lowercase", "font-style", "text-transform"],
+    "right_answer": "text-transform"
+  },
+  {
+    "title": "Which CSS property controls animation delay?",
+    "answers": ["time-delay", "animation-wait", "delay", "animation-delay"],
+    "right_answer": "animation-delay"
+  },
+  {
+    "title": "Which CSS property is used to set the font style?",
+    "answers": ["text-style", "font-family", "font-weight", "font-style"],
+    "right_answer": "font-style"
+  },
+  {
+    "title": "Which CSS property creates space between borders and content?",
+    "answers": ["gap", "border-spacing", "margin", "padding"],
+    "right_answer": "padding"
+  },
+  {
+    "title": "Which property aligns items in flexbox horizontally?",
+    "answers": ["align-content", "align-items", "flex-align", "justify-content"],
+    "right_answer": "justify-content"
+  },
+  {
+    "title": "Which CSS property is used for background images?",
+    "answers": ["background", "bg-image", "image", "background-image"],
+    "right_answer": "background-image"
+  },
+  {
+    "title": "Which property sets the list style image?",
+    "answers": ["list-icon", "list-style-img", "list-image", "list-style-image"],
+    "right_answer": "list-style-image"
+  },
+  {
+    "title": "Which CSS unit is relative to the viewport width?",
+    "answers": ["em", "%", "vh", "vw"],
+    "right_answer": "vw"
+  },
+  {
+    "title": "Which CSS unit is relative to the viewport height?",
+    "answers": ["%", "em", "vw", "vh"],
+    "right_answer": "vh"
+  },
+  {
+    "title": "Which CSS property clips content?",
+    "answers": ["hide", "crop", "cut", "clip"],
+    "right_answer": "clip"
+  },
+  {
+    "title": "Which property sets overflow behavior?",
+    "answers": ["flow", "overflowing", "scrolling", "overflow"],
+    "right_answer": "overflow"
+  },
+  {
+    "title": "Which CSS property sets text indentation?",
+    "answers": ["paragraph-indent", "start-text", "indent", "text-indent"],
+    "right_answer": "text-indent"
+  },
+  {
+    "title": "Which selector selects direct child elements?",
+    "answers": ["A ~ B", "A B", "A + B", "A > B"],
+    "right_answer": "A > B"
+  },
+  {
+    "title": "Which selector selects the next sibling element?",
+    "answers": ["A B", "A ~ B", "A > B", "A + B"],
+    "right_answer": "A + B"
+  },
+  {
+    "title": "Which property specifies the speed curve of animations?",
+    "answers": ["animation-style", "animation-curve", "animation-speed", "animation-timing-function"],
+    "right_answer": "animation-timing-function"
+  },
+  {
+    "title": "Which pseudo-class selects the first child?",
+    "answers": [":start", ":one", ":first", ":first-child"],
+    "right_answer": ":first-child"
+  },
+  {
+    "title": "Which pseudo-class is used to style a link on hover?",
+    "answers": [":visited", ":active", ":link", ":hover"],
+    "right_answer": ":hover"
+  },
+  {
+    "title": "Which property is used to specify border style?",
+    "answers": ["border-kind", "border-design", "border-type", "border-style"],
+    "right_answer": "border-style"
+  },
+  {
+    "title": "Which property sets minimum height?",
+    "answers": ["limit-height", "min-size", "height-min", "min-height"],
+    "right_answer": "min-height"
+  },
+  {
+    "title": "Which CSS property controls white-space behavior?",
+    "answers": ["wrap", "text-space", "spacing", "white-space"],
+    "right_answer": "white-space"
+  },
+  {
+    "title": "Which property is used to set table layout?",
+    "answers": ["grid-layout", "layout-table", "table-style", "table-layout"],
+    "right_answer": "table-layout"
+  },
+  {
+    "title": "Which property defines a flexible length?",
+    "answers": ["grow", "flex-size", "flex-shrink", "flex-grow"],
+    "right_answer": "flex-grow"
+  },
+  {
+    "title": "Which property is used to center items in grid?",
+    "answers": ["align-grid", "center-items", "grid-align", "place-items"],
+    "right_answer": "place-items"
+  },
+  {
+    "title": "Which property defines row size in grid?",
+    "answers": ["template-rows", "rows", "grid-rows", "grid-template-rows"],
+    "right_answer": "grid-template-rows"
+  },
+  {
+    "title": "Which property defines column size in grid?",
+    "answers": ["col-size", "grid-cols", "columns", "grid-template-columns"],
+    "right_answer": "grid-template-columns"
+  },
+  {
+    "title": "Which CSS function repeats values?",
+    "answers": ["cycle()", "each()", "loop()", "repeat()"],
+    "right_answer": "repeat()"
+  },
+  {
+    "title": "Which CSS property controls object fit for images?",
+    "answers": ["img-fit", "fit", "image-fit", "object-fit"],
+    "right_answer": "object-fit"
+  },
+  {
+    "title": "Which CSS property sets the blend mode?",
+    "answers": ["color-blend", "background-blend-mode", "blend-mode", "mix-mode"],
+    "right_answer": "background-blend-mode"
+  },
+  {
+    "title": "Which property is used to set transition duration?",
+    "answers": ["speed", "transition-time", "duration", "transition-duration"],
+    "right_answer": "transition-duration"
+  },
+  {
+    "title": "Which property is used to set transition delay?",
+    "answers": ["transition-stop", "transition-wait", "delay", "transition-delay"],
+    "right_answer": "transition-delay"
+  },
+  {
+    "title": "Which CSS property specifies transition timing?",
+    "answers": ["timing-style", "transition-curve", "transition-timing", "transition-timing-function"],
+    "right_answer": "transition-timing-function"
+  },
+  {
+    "title": "Which property specifies spacing in tables?",
+    "answers": ["table-spacing", "cell-space", "table-gap", "border-spacing"],
+    "right_answer": "border-spacing"
+  },
+  {
+    "title": "Which property controls vertical alignment?",
+    "answers": ["align-y", "v-align", "align-vertical", "vertical-align"],
+    "right_answer": "vertical-align"
+  },
+  {
+    "title": "Which property is used to collapse table borders?",
+    "answers": ["border-merge", "collapse", "table-collapse", "border-collapse"],
+    "right_answer": "border-collapse"
+  },
+  {
+    "title": "Which CSS property sets writing direction?",
+    "answers": ["layout-direction", "text-direction", "writing-direction", "direction"],
+    "right_answer": "direction"
+  },
+  {
+    "title": "Which CSS function adds blur?",
+    "answers": ["mix()", "shadow()", "blur()", "filter()"],
+    "right_answer": "filter()"
+  },
+  {
+    "title": "Which property is used for fixed positioning?",
+    "answers": ["layout: fixed", "fixed", "fixed-position", "position: fixed"],
+    "right_answer": "position: fixed"
+  },
+  {
+    "title": "Which CSS property controls outline style?",
+    "answers": ["line-style", "outline-type", "border-outline", "outline-style"],
+    "right_answer": "outline-style"
+  },
+  {
+    "title": "Which CSS property controls outline color?",
+    "answers": ["outline-style", "color-outline", "border-color", "outline-color"],
+    "right_answer": "outline-color"
+  },
+  {
+    "title": "Which CSS property controls overflow on x-axis?",
+    "answers": ["x-overflow", "scroll-x", "overflow", "overflow-x"],
+    "right_answer": "overflow-x"
+  },
+  {
+    "title": "Which CSS property controls overflow on y-axis?",
+    "answers": ["y-overflow", "scroll-y", "overflow", "overflow-y"],
+    "right_answer": "overflow-y"
+  },
+  {
+    "title": "Which CSS property sets background size?",
+    "answers": ["image-size", "size-bg", "bg-size", "background-size"],
+    "right_answer": "background-size"
+  },
+  {
+    "title": "Which CSS property prevents text from wrapping to the next line?",
+    "answers": ["word-break: normal", "overflow: hidden", "text-wrap: none", "white-space: nowrap"],
+    "right_answer": "white-space: nowrap"
+  },
+  {
+    "title": "Which pseudo-element is used to style the first letter of a paragraph?",
+    "answers": ["::start-letter", ":first-letter", "::first-char", "::first-letter"],
+    "right_answer": "::first-letter"
+  },
+  {
+    "title": "Which CSS property defines the minimum width an element can be?",
+    "answers": ["limit-width", "width-min", "min-size", "min-width"],
+    "right_answer": "min-width"
+  },
+  {
+    "title": "Which value of 'flex-direction' arranges items vertically?",
+    "answers": ["stack", "vertical", "row", "column"],
+    "right_answer": "column"
+  },
+  {
+    "title": "Which CSS function creates a circular radial gradient?",
+    "answers": ["round-gradient()", "ellipse-gradient()", "circle-gradient()", "radial-gradient()"],
+    "right_answer": "radial-gradient()"
+  },
+  {
+    "title": "Which property controls the stacking order of positioned elements?",
+    "answers": ["order", "stack", "layer", "z-index"],
+    "right_answer": "z-index"
+  },
+  {
+    "title": "Which pseudo-class targets an element when it is being clicked?",
+    "answers": [":pressed", ":focus", ":hover", ":active"],
+    "right_answer": ":active"
+  },
+  {
+    "title": "Which CSS property makes an element resizeable by the user?",
+    "answers": ["drag-resize: on", "size: auto", "user-resize: true", "resize: both"],
+    "right_answer": "resize: both"
+  },
+  {
+    "title": "Which property aligns flex lines within a flex container?",
+    "answers": ["flex-align", "justify-content", "align-items", "align-content"],
+    "right_answer": "align-content"
+  },
+  {
+    "title": "Which CSS at-rule is used to import another stylesheet?",
+    "answers": ["@use", "@load", "@include", "@import"],
+    "right_answer": "@import"
+  }
+]

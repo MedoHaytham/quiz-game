@@ -1,0 +1,502 @@
+[
+  {
+    "title": "What does JavaScript stand for?",
+    "answers": ["JScript", "Just Script", "Java Source", "JavaScript"],
+    "right_answer": "JavaScript"
+  },
+  {
+    "title": "Which symbol is used for single-line comments in JavaScript?",
+    "answers": ["#", "/* */", "<!-- -->", "//"],
+    "right_answer": "//"
+  },
+  {
+    "title": "How do you declare a variable in JavaScript?",
+    "answers": ["v x;", "dec x;", "variable x;", "var x;"],
+    "right_answer": "var x;"
+  },
+  {
+    "title": "Which keyword is used to declare a constant variable?",
+    "answers": ["static", "var", "let", "const"],
+    "right_answer": "const"
+  },
+  {
+    "title": "What is the correct way to write 'Hello World' in an alert box?",
+    "answers": ["msgBox('Hello World')", "alertBox('Hello World')", "msg('Hello World')", "alert('Hello World')"],
+    "right_answer": "alert('Hello World')"
+  },
+  {
+    "title": "How do you create a function in JavaScript?",
+    "answers": ["def myFunction()", "create function myFunction()", "function:myFunction()", "function myFunction()"],
+    "right_answer": "function myFunction()"
+  },
+  {
+    "title": "How do you call a function named 'myFunction'?",
+    "answers": ["execute myFunction()", "run(myFunction)", "call myFunction()", "myFunction()"],
+    "right_answer": "myFunction()"
+  },
+  {
+    "title": "Which operator is used to compare value and type?",
+    "answers": ["!=", "=", "==", "==="],
+    "right_answer": "==="
+  },
+  {
+    "title": "What will `typeof null` return?",
+    "answers": ["'undefined'", "'string'", "'null'", "'object'"],
+    "right_answer": "'object'"
+  },
+  {
+    "title": "How do you write an IF statement in JavaScript?",
+    "answers": ["if i = 5", "if i == 5 then", "if i == 5 then", "if (i == 5)"],
+    "right_answer": "if (i == 5)"
+  },
+  {
+    "title": "How does a WHILE loop start?",
+    "answers": ["loop while i <= 10", "while i <= 10", "while (i <= 10; i++)", "while (i <= 10)"],
+    "right_answer": "while (i <= 10)"
+  },
+  {
+    "title": "How does a FOR loop start?",
+    "answers": ["for i = 1 to 5", "for (i <= 5; i++)", "for (i = 0; i <= 5)", "for (i = 0; i <= 5; i++)"],
+    "right_answer": "for (i = 0; i <= 5; i++)"
+  },
+  {
+    "title": "Which method adds an element to the end of an array?",
+    "answers": ["unshift()", "shift()", "pop()", "push()"],
+    "right_answer": "push()"
+  },
+  {
+    "title": "Which method removes the last element from an array?",
+    "answers": ["slice()", "shift()", "push()", "pop()"],
+    "right_answer": "pop()"
+  },
+  {
+    "title": "How do you round a number to the nearest integer?",
+    "answers": ["Math.floor(4.6)", "Math.ceil(4.6)", "round(4.6)", "Math.round(4.6)"],
+    "right_answer": "Math.round(4.6)"
+  },
+  {
+    "title": "How do you find the length of a string?",
+    "answers": [".count", ".len()", ".size", ".length"],
+    "right_answer": ".length"
+  },
+  {
+    "title": "Which event occurs when the user clicks on an HTML element?",
+    "answers": ["onmouseover", "onmouseclick", "onchange", "onclick"],
+    "right_answer": "onclick"
+  },
+  {
+    "title": "How do you select an element by ID in JavaScript?",
+    "answers": ["selectById()", "getElement()", "querySelector()", "getElementById()"],
+    "right_answer": "getElementById()"
+  },
+  {
+    "title": "What is the correct syntax for referring to an external script?",
+    "answers": ["<js src='xxx.js'>", "<script name='xxx.js'>", "<script href='xxx.js'>", "<script src='xxx.js'>"],
+    "right_answer": "<script src='xxx.js'>"
+  },
+  {
+    "title": "How do you write a conditional statement for multiple conditions?",
+    "answers": ["ifelse", "elseif", "if else", "else if"],
+    "right_answer": "else if"
+  },
+  {
+    "title": "Which method converts a string to uppercase?",
+    "answers": ["changeCase('upper')", "toUpper()", "upperCase()", "toUpperCase()"],
+    "right_answer": "toUpperCase()"
+  },
+  {
+    "title": "What is the output of `Boolean(0)`?",
+    "answers": ["null", "undefined", "true", "false"],
+    "right_answer": "false"
+  },
+  {
+    "title": "How do you create an array in JavaScript?",
+    "answers": ["var arr = <>", "var arr = ()", "var arr = {}", "var arr = []"],
+    "right_answer": "var arr = []"
+  },
+  {
+    "title": "Which loop is guaranteed to execute at least once?",
+    "answers": ["foreach", "while", "for", "do-while"],
+    "right_answer": "do-while"
+  },
+  {
+    "title": "What does `NaN` stand for?",
+    "answers": ["Negative Number", "No available Number", "Null and None", "Not a Number"],
+    "right_answer": "Not a Number"
+  },
+  {
+    "title": "How do you stop a loop early?",
+    "answers": ["return", "exit", "stop", "break"],
+    "right_answer": "break"
+  },
+  {
+    "title": "How do you skip to the next iteration of a loop?",
+    "answers": ["pass", "skip", "next", "continue"],
+    "right_answer": "continue"
+  },
+  {
+    "title": "Which method joins array elements into a string?",
+    "answers": ["combine()", "merge()", "concat()", "join()"],
+    "right_answer": "join()"
+  },
+  {
+    "title": "What will `parseInt('10px')` return?",
+    "answers": ["10px", "NaN", "'10px'", "10"],
+    "right_answer": "10"
+  },
+  {
+    "title": "How do you access the first element of an array?",
+    "answers": ["arr.get(0)", "arr.first()", "arr[1]", "arr[0]"],
+    "right_answer": "arr[0]"
+  },
+  {
+    "title": "Which operator is used for logical AND?",
+    "answers": ["&", "!", "||", "&&"],
+    "right_answer": "&&"
+  },
+  {
+    "title": "Which operator is used for logical OR?",
+    "answers": ["|", "!", "&&", "||"],
+    "right_answer": "||"
+  },
+  {
+    "title": "What is the default value of an uninitialized variable?",
+    "answers": ["''", "0", "null", "undefined"],
+    "right_answer": "undefined"
+  },
+  {
+    "title": "How do you add a new property to an object?",
+    "answers": ["obj.add('new', value)", "obj[ 'new' ] = value", "obj.new = value", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What does `this` keyword refer to in a method?",
+    "answers": ["The function itself", "The global object", "The parent object", "The current object"],
+    "right_answer": "The current object"
+  },
+  {
+    "title": "How do you create an object literal?",
+    "answers": ["var obj = <>", "var obj = ()", "var obj = []", "var obj = {}"],
+    "right_answer": "var obj = {}"
+  },
+  {
+    "title": "Which method removes the first element of an array?",
+    "answers": ["splice()", "slice()", "pop()", "shift()"],
+    "right_answer": "shift()"
+  },
+  {
+    "title": "How do you check if a variable is an array?",
+    "answers": ["isArray(arr)", "arr.isArray()", "typeof arr === 'array'", "Array.isArray()"],
+    "right_answer": "Array.isArray()"
+  },
+  {
+    "title": "What will `console.log(2 + '2')` output?",
+    "answers": ["NaN", "22", "4", "'22'"],
+    "right_answer": "'22'"
+  },
+  {
+    "title": "Which method converts JSON to a JavaScript object?",
+    "answers": ["JSON.convert()", "JSON.toObject()", "JSON.stringify()", "JSON.parse()"],
+    "right_answer": "JSON.parse()"
+  },
+  {
+    "title": "Which method converts an object to JSON string?",
+    "answers": ["object.toJSON()", "JSON.toString()", "JSON.parse()", "JSON.stringify()"],
+    "right_answer": "JSON.stringify()"
+  },
+  {
+    "title": "What is a closure in JavaScript?",
+    "answers": ["An object method", "A loop that closes", "A function with no parameters", "A function inside another function"],
+    "right_answer": "A function inside another function"
+  },
+  {
+    "title": "How do you prevent default behavior in an event?",
+    "answers": ["event.cancel()", "event.prevent()", "event.stop()", "event.preventDefault()"],
+    "right_answer": "event.preventDefault()"
+  },
+  {
+    "title": "How do you stop event propagation?",
+    "answers": ["event.cancelBubble()", "event.halt()", "event.stop()", "event.stopPropagation()"],
+    "right_answer": "event.stopPropagation()"
+  },
+  {
+    "title": "Which method selects elements by class name?",
+    "answers": ["selectByClass()", "getElementByClass()", "querySelectorAll()", "getElementsByClassName()"],
+    "right_answer": "getElementsByClassName()"
+  },
+  {
+    "title": "What does DOM stand for?",
+    "answers": ["Display Object Management", "Document Order Model", "Data Object Model", "Document Object Model"],
+    "right_answer": "Document Object Model"
+  },
+  {
+    "title": "How do you add an event listener?",
+    "answers": ["element.listen('click', func)", "element.on('click', func)", "element.addEvent('click', func)", "element.addEventListener('click', func)"],
+    "right_answer": "element.addEventListener('click', func)"
+  },
+  {
+    "title": "What is the purpose of `setTimeout()`?",
+    "answers": ["Pause execution", "Stop execution", "Repeat execution", "Delay execution"],
+    "right_answer": "Delay execution"
+  },
+  {
+    "title": "What is the purpose of `setInterval()`?",
+    "answers": ["Clear timeout", "Stop interval", "Execute once after delay", "Repeat execution"],
+    "right_answer": "Repeat execution"
+  },
+  {
+    "title": "How do you clear a timeout?",
+    "answers": ["timeout.clear()", "cancelTimeout()", "stopTimeout()", "clearTimeout()"],
+    "right_answer": "clearTimeout()"
+  },
+  {
+    "title": "What does `let` keyword do?",
+    "answers": ["Function-scoped variable", "Constant variable", "Global variable", "Block-scoped variable"],
+    "right_answer": "Block-scoped variable"
+  },
+  {
+    "title": "What is the difference between `==` and `===`?",
+    "answers": ["Syntax", "Speed", "No difference", "Type coercion vs strict equality"],
+    "right_answer": "Type coercion vs strict equality"
+  },
+  {
+    "title": "How do you create a promise?",
+    "answers": ["Promise()", "new Async()", "Promise.create()", "new Promise()"],
+    "right_answer": "new Promise()"
+  },
+  {
+    "title": "What does `.then()` do?",
+    "answers": ["Cancels promise", "Creates promise", "Handles rejection", "Handles fulfillment"],
+    "right_answer": "Handles fulfillment"
+  },
+  {
+    "title": "What does `.catch()` do?",
+    "answers": ["Logs error", "Creates error", "Handles fulfillment", "Handles rejection"],
+    "right_answer": "Handles rejection"
+  },
+  {
+    "title": "What is async/await?",
+    "answers": ["Error handling", "Loop control", "Synchronous code", "Asynchronous syntax sugar"],
+    "right_answer": "Asynchronous syntax sugar"
+  },
+  {
+    "title": "How do you use `try...catch`?",
+    "answers": ["Function declaration", "Conditional execution", "Loop control", "Error handling"],
+    "right_answer": "Error handling"
+  },
+  {
+    "title": "What is event delegation?",
+    "answers": ["Bubbling events", "Cloning events", "Removing events", "Attaching events to parent"],
+    "right_answer": "Attaching events to parent"
+  },
+  {
+    "title": "What is the `this` value in an arrow function?",
+    "answers": ["undefined", "Global object", "Dynamic", "Lexical (inherited)"],
+    "right_answer": "Lexical (inherited)"
+  },
+  {
+    "title": "How do you destructure an array?",
+    "answers": ["let [a: b] = arr", "let a, b = arr", "let {a, b} = arr", "let [a, b] = arr"],
+    "right_answer": "let [a, b] = arr"
+  },
+  {
+    "title": "How do you destructure an object?",
+    "answers": ["let {a: b} = obj", "let a, b = obj", "let [a, b] = obj", "let {a, b} = obj"],
+    "right_answer": "let {a, b} = obj"
+  },
+  {
+    "title": "What is the spread operator?",
+    "answers": ["--", "++", "**", "..."],
+    "right_answer": "..."
+  },
+  {
+    "title": "What is the rest parameter?",
+    "answers": ["args...", "args[]", "**args", "...args"],
+    "right_answer": "...args"
+  },
+  {
+    "title": "What does `map()` return?",
+    "answers": ["Boolean", "Single value", "Original array", "New array"],
+    "right_answer": "New array"
+  },
+  {
+    "title": "What does `filter()` return?",
+    "answers": ["Index", "Boolean", "First match", "New filtered array"],
+    "right_answer": "New filtered array"
+  },
+  {
+    "title": "What does `reduce()` return?",
+    "answers": ["Object", "Boolean", "Array", "Single value"],
+    "right_answer": "Single value"
+  },
+  {
+    "title": "What is a template literal?",
+    "answers": ["JSON string", "HTML string", "Regular string", "String with backticks"],
+    "right_answer": "String with backticks"
+  },
+  {
+    "title": "How do you import a module?",
+    "answers": ["load 'module'", "include 'module'", "require('module')", "import {x} from 'module'"],
+    "right_answer": "import {x} from 'module'"
+  },
+  {
+    "title": "How do you export a function?",
+    "answers": ["return f()", "module.exports = f", "export function f()", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What is `localStorage`?",
+    "answers": ["RAM storage", "Cookie storage", "Session storage", "Permanent browser storage"],
+    "right_answer": "Permanent browser storage"
+  },
+  {
+    "title": "What is `sessionStorage`?",
+    "answers": ["Server storage", "Cookie storage", "Permanent storage", "Tab-specific storage"],
+    "right_answer": "Tab-specific storage"
+  },
+  {
+    "title": "How do you set an item in localStorage?",
+    "answers": ["localStorage.save('key', 'value')", "localStorage.add('key', 'value')", "localStorage.set('key', 'value')", "localStorage.setItem('key', 'value')"],
+    "right_answer": "localStorage.setItem('key', 'value')"
+  },
+  {
+    "title": "How do you get an item from localStorage?",
+    "answers": ["localStorage.fetch('key')", "localStorage.read('key')", "localStorage.get('key')", "localStorage.getItem('key')"],
+    "right_answer": "localStorage.getItem('key')"
+  },
+  {
+    "title": "What is the purpose of `fetch()`?",
+    "answers": ["Validate forms", "Store data", "Parse JSON", "Make HTTP requests"],
+    "right_answer": "Make HTTP requests"
+  },
+  {
+    "title": "What is `async` keyword used for?",
+    "answers": ["Handle errors", "Loop asynchronously", "Make code synchronous", "Declare async function"],
+    "right_answer": "Declare async function"
+  },
+  {
+    "title": "What is `await` used for?",
+    "answers": ["Chain promises", "Reject promise", "Create promise", "Pause until promise resolves"],
+    "right_answer": "Pause until promise resolves"
+  },
+  {
+    "title": "What is a generator function?",
+    "answers": ["gen function()", "function ()", "async function()", "function* ()"],
+    "right_answer": "function* ()"
+  },
+  {
+    "title": "What does `yield` do?",
+    "answers": ["Ends function", "Returns value", "Pauses generator", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What is the event loop?",
+    "answers": ["Handles errors", "Repeats code", "Loops over arrays", "Manages async callbacks"],
+    "right_answer": "Manages async callbacks"
+  },
+  {
+    "title": "What is hoisting?",
+    "answers": ["None", "Functions moved to top", "Variables moved to top", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What is `strict mode`?",
+    "answers": ["Disables JS", "Enforces better practices", "'use strict'", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What is IIFE?",
+    "answers": ["Internal Function", "Inline Function", "Infinite Loop", "Immediately Invoked Function Expression"],
+    "right_answer": "Immediately Invoked Function Expression"
+  },
+  {
+    "title": "What is prototypal inheritance?",
+    "answers": ["Arrays inherit", "Functions inherit", "Classes inherit from classes", "Objects inherit from objects"],
+    "right_answer": "Objects inherit from objects"
+  },
+  {
+    "title": "What does `Object.create()` do?",
+    "answers": ["Merges objects", "Clones object", "Copies object", "Creates object with prototype"],
+    "right_answer": "Creates object with prototype"
+  },
+  {
+    "title": "What is the `new` keyword?",
+    "answers": ["Binds this", "Calls function", "Creates instance", "All of the above"],
+    "right_answer": "All of the above"
+  },
+  {
+    "title": "What is a callback function?",
+    "answers": ["Error handler", "Async function", "Function that calls back", "Function passed as argument"],
+    "right_answer": "Function passed as argument"
+  },
+  {
+    "title": "What is callback hell?",
+    "answers": ["Slow callback", "Error in callback", "Infinite callbacks", "Nested callbacks"],
+    "right_answer": "Nested callbacks"
+  },
+  {
+    "title": "What is a higher-order function?",
+    "answers": ["Pure function", "Async function", "Math function", "Function that takes/returns function"],
+    "right_answer": "Function that takes/returns function"
+  },
+  {
+    "title": "What is currying?",
+    "answers": ["Data binding", "Error handling", "Looping technique", "Transforming function with multiple args"],
+    "right_answer": "Transforming function with multiple args"
+  },
+  {
+    "title": "What is debouncing?",
+    "answers": ["Pause function", "Cancel function", "Repeat function", "Delay function call"],
+    "right_answer": "Delay function call"
+  },
+  {
+    "title": "What is throttling?",
+    "answers": ["Repeat function", "Cancel function", "Speed up function", "Limit function calls"],
+    "right_answer": "Limit function calls"
+  },
+  {
+    "title": "What is the `in` operator used for?",
+    "answers": ["Compare types", "Check value in array", "Loop over array", "Check property in object"],
+    "right_answer": "Check property in object"
+  },
+  {
+    "title": "What does `instanceof` check?",
+    "answers": ["Property existence", "Value equality", "Type equality", "Prototype chain"],
+    "right_answer": "Prototype chain"
+  },
+  {
+    "title": "What is the difference between `null` and `undefined`?",
+    "answers": ["undefined is string", "null is object", "Same thing", "Intentional vs unintentional absence"],
+    "right_answer": "Intentional vs unintentional absence"
+  },
+  {
+    "title": "What is a pure function?",
+    "answers": ["Uses return", "No side effects", "Same input → same output", "Both A and B"],
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What is memoization?",
+    "answers": ["Clone function", "Delay function", "Repeat function", "Cache function results"],
+    "right_answer": "Cache function results"
+  },
+  {
+    "title": "What is the `Symbol` type?",
+    "answers": ["Boolean type", "Number type", "String type", "Unique identifier"],
+    "right_answer": "Unique identifier"
+  },
+  {
+    "title": "What is the purpose of `Proxy`?",
+    "answers": ["Seal object", "Freeze object", "Clone object", "Intercept object operations"],
+    "right_answer": "Intercept object operations"
+  },
+  {
+    "title": "What does `Reflect` API do?",
+    "answers": ["Freeze objects", "Clone objects", "Reflect light", "Mirror of Proxy operations"],
+    "right_answer": "Mirror of Proxy operations"
+  },
+  {
+    "title": "Which method creates a shallow copy of an array?",
+    "answers": ["array.duplicate()", "array.clone()", "array.copy()", "array.slice()"],
+    "right_answer": "array.slice()"
+  }
+]

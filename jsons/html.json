@@ -1,0 +1,502 @@
+[
+  {
+    "title": "Which HTML element represents the root of an HTML document?",
+    "answers": ["<body>", "<root>", "<document>", "<html>"],
+    "right_answer": "<html>"
+  },
+  {
+    "title": "Which tag is used to define the document's metadata?",
+    "answers": ["<meta>", "<head>", "<title>", "<style>"],
+    "right_answer": "<head>"
+  },
+  {
+    "title": "Which element is used to define navigation links?",
+    "answers": ["<menu>", "<nav>", "<navigation>", "<links>"],
+    "right_answer": "<nav>"
+  },
+  {
+    "title": "Which HTML5 element defines self-contained content like articles?",
+    "answers": ["<section>", "<div>", "<article>", "<content>"],
+    "right_answer": "<article>"
+  },
+  {
+    "title": "Which tag is used for a section of a page?",
+    "answers": ["<div>", "<area>", "<section>", "<block>"],
+    "right_answer": "<section>"
+  },
+  {
+    "title": "Which element defines a header for a document or section?",
+    "answers": ["<top>", "<head>", "<header>", "<title>"],
+    "right_answer": "<header>"
+  },
+  {
+    "title": "Which element defines a footer for a document or section?",
+    "answers": ["<bottom>", "<footer>", "<end>", "<base>"],
+    "right_answer": "<footer>"
+  },
+  {
+    "title": "Which tag is used to group content for styling purposes?",
+    "answers": ["<group>", "<span>", "<div>", "<block>"],
+    "right_answer": "<div>"
+  },
+  {
+    "title": "Which tag is used to group inline elements?",
+    "answers": ["<div>", "<group>", "<inline>", "<span>"],
+    "right_answer": "<span>"
+  },
+  {
+    "title": "Which element defines additional details that the user can view or hide?",
+    "answers": ["<info>", "<details>", "<summary>", "<aside>"],
+    "right_answer": "<details>"
+  },
+  {
+    "title": "Which tag is used inside <details> to define a visible heading?",
+    "answers": ["<caption>", "<title>", "<summary>", "<heading>"],
+    "right_answer": "<summary>"
+  },
+  {
+    "title": "Which HTML element is used for aside content?",
+    "answers": ["<sidebar>", "<aside>", "<note>", "<extra>"],
+    "right_answer": "<aside>"
+  },
+  {
+    "title": "Which tag defines a caption for a <figure> element?",
+    "answers": ["<legend>", "<figcaption>", "<caption>", "<label>"],
+    "right_answer": "<figcaption>"
+  },
+  {
+    "title": "Which element is used to group related content with a caption?",
+    "answers": ["<group>", "<figure>", "<media>", "<block>"],
+    "right_answer": "<figure>"
+  },
+  {
+    "title": "Which tag is used to embed audio content?",
+    "answers": ["<sound>", "<music>", "<audio>", "<media>"],
+    "right_answer": "<audio>"
+  },
+  {
+    "title": "Which tag is used to embed video content?",
+    "answers": ["<movie>", "<video>", "<media>", "<clip>"],
+    "right_answer": "<video>"
+  },
+  {
+    "title": "Which attribute specifies an alternate text for an image?",
+    "answers": ["title", "desc", "alt", "caption"],
+    "right_answer": "alt"
+  },
+  {
+    "title": "Which attribute makes an image responsive?",
+    "answers": ["responsive", "fluid", "width='100%'", "srcset"],
+    "right_answer": "srcset"
+  },
+  {
+    "title": "Which element is used to draw graphics via scripting?",
+    "answers": ["<graphics>", "<svg>", "<canvas>", "<draw>"],
+    "right_answer": "<canvas>"
+  },
+  {
+    "title": "Which element is used for scalable vector graphics?",
+    "answers": ["<canvas>", "<vector>", "<svg>", "<image>"],
+    "right_answer": "<svg>"
+  },
+  {
+    "title": "Which input type is used for a date picker?",
+    "answers": ["date", "calendar", "datetime", "time"],
+    "right_answer": "date"
+  },
+  {
+    "title": "Which input type allows selecting a color?",
+    "answers": ["picker", "color", "rgb", "hex"],
+    "right_answer": "color"
+  },
+  {
+    "title": "Which attribute specifies where to send form data?",
+    "answers": ["method", "target", "action", "submit"],
+    "right_answer": "action"
+  },
+  {
+    "title": "Which attribute specifies how form data should be sent?",
+    "answers": ["action", "method", "enctype", "target"],
+    "right_answer": "method"
+  },
+  {
+    "title": "Which value of method sends data in the URL?",
+    "answers": ["POST", "SEND", "GET", "PUT"],
+    "right_answer": "GET"
+  },
+  {
+    "title": "Which input type creates a submit button?",
+    "answers": ["submit", "button", "send", "go"],
+    "right_answer": "submit"
+  },
+  {
+    "title": "Which tag groups related form elements?",
+    "answers": ["<group>", "<formgroup>", "<fieldset>", "<section>"],
+    "right_answer": "<fieldset>"
+  },
+  {
+    "title": "Which tag provides a caption for a <fieldset>?",
+    "answers": ["<caption>", "<title>", "<legend>", "<label>"],
+    "right_answer": "<legend>"
+  },
+  {
+    "title": "Which attribute associates a label with an input?",
+    "answers": ["name", "id", "for", "link"],
+    "right_answer": "for"
+  },
+  {
+    "title": "Which attribute is required for accessibility in <label>?",
+    "answers": ["for", "id", "name", "aria-label"],
+    "right_answer": "for"
+  },
+  {
+    "title": "Which input type creates a range slider?",
+    "answers": ["range", "slider", "number", "seek"],
+    "right_answer": "range"
+  },
+  {
+    "title": "Which attribute sets the minimum value for an input?",
+    "answers": ["low", "min", "start", "floor"],
+    "right_answer": "min"
+  },
+  {
+    "title": "Which attribute sets the maximum value for an input?",
+    "answers": ["high", "max", "end", "ceiling"],
+    "right_answer": "max"
+  },
+  {
+    "title": "Which input type is used for email validation?",
+    "answers": ["mail", "email", "text", "url"],
+    "right_answer": "email"
+  },
+  {
+    "title": "Which input type validates a URL?",
+    "answers": ["link", "url", "web", "http"],
+    "right_answer": "url"
+  },
+  {
+    "title": "Which attribute makes an input field required?",
+    "answers": ["must", "need", "required", "mandatory"],
+    "right_answer": "required"
+  },
+  {
+    "title": "Which attribute provides a short hint in an input field?",
+    "answers": ["tip", "hint", "placeholder", "note"],
+    "right_answer": "placeholder"
+  },
+  {
+    "title": "Which tag creates a dropdown list?",
+    "answers": ["<list>", "<dropdown>", "<select>", "<option>"],
+    "right_answer": "<select>"
+  },
+  {
+    "title": "Which tag defines an option in a dropdown?",
+    "answers": ["<choice>", "<item>", "<option>", "<value>"],
+    "right_answer": "<option>"
+  },
+  {
+    "title": "Which attribute allows multiple selections in a <select>?",
+    "answers": ["multi", "multiple", "select", "many"],
+    "right_answer": "multiple"
+  },
+  {
+    "title": "Which tag groups options in a dropdown?",
+    "answers": ["<group>", "<optgroup>", "<section>", "<block>"],
+    "right_answer": "<optgroup>"
+  },
+  {
+    "title": "Which attribute defines the text for an <optgroup>?",
+    "answers": ["text", "name", "label", "title"],
+    "right_answer": "label"
+  },
+  {
+    "title": "Which tag creates a multi-line text input?",
+    "answers": ["<input>", "<text>", "<textarea>", "<multitext>"],
+    "right_answer": "<textarea>"
+  },
+  {
+    "title": "Which attribute specifies the visible width of a <textarea>?",
+    "answers": ["width", "cols", "size", "length"],
+    "right_answer": "cols"
+  },
+  {
+    "title": "Which attribute specifies the visible height of a <textarea>?",
+    "answers": ["height", "rows", "lines", "size"],
+    "right_answer": "rows"
+  },
+  {
+    "title": "Which element is used to output data from a script?",
+    "answers": ["<result>", "<data>", "<output>", "<print>"],
+    "right_answer": "<output>"
+  },
+  {
+    "title": "Which attribute links an <output> to form elements?",
+    "answers": ["link", "for", "name", "id"],
+    "right_answer": "for"
+  },
+  {
+    "title": "Which tag is used to embed external content like a webpage?",
+    "answers": ["<frame>", "<iframe>", "<embed>", "<object>"],
+    "right_answer": "<iframe>"
+  },
+  {
+    "title": "Which tag is used to embed plugins like Flash?",
+    "answers": ["<plugin>", "<object>", "<embed>", "<media>"],
+    "right_answer": "<embed>"
+  },
+  {
+    "title": "Which attribute specifies the relationship between documents?",
+    "answers": ["type", "rel", "link", "href"],
+    "right_answer": "rel"
+  },
+  {
+    "title": "Which rel value indicates a stylesheet?",
+    "answers": ["css", "style", "stylesheet", "link"],
+    "right_answer": "stylesheet"
+  },
+  {
+    "title": "Which tag is used to link an external stylesheet?",
+    "answers": ["<style>", "<css>", "<link>", "<script>"],
+    "right_answer": "<link>"
+  },
+  {
+    "title": "Which attribute specifies the media type for a <link>?",
+    "answers": ["type", "media", "format", "device"],
+    "right_answer": "media"
+  },
+  {
+    "title": "Which meta tag defines character encoding?",
+    "answers": ["<meta encoding='UTF-8'>", "<meta charset='UTF-8'>", "<meta type='UTF-8'>", "<meta lang='UTF-8'>"],
+    "right_answer": "<meta charset='UTF-8'>"
+  },
+  {
+    "title": "Which meta tag defines the viewport for responsive design?",
+    "answers": ["<meta name='screen'>", "<meta name='viewport'>", "<meta name='responsive'>", "<meta name='mobile'>"],
+    "right_answer": "<meta name='viewport'>"
+  },
+  {
+    "title": "Which value prevents zooming on mobile?",
+    "answers": ["user-scalable=no", "zoom=false", "pinch=no", "scale=1"],
+    "right_answer": "user-scalable=no"
+  },
+  {
+    "title": "Which tag defines the base URL for all relative URLs?",
+    "answers": ["<root>", "<url>", "<base>", "<path>"],
+    "right_answer": "<base>"
+  },
+  {
+    "title": "Which attribute specifies the target for <base>?",
+    "answers": ["href", "src", "url", "link"],
+    "right_answer": "href"
+  },
+  {
+    "title": "Which element is used for a thematic break?",
+    "answers": ["<line>", "<break>", "<hr>", "<separator>"],
+    "right_answer": "<hr>"
+  },
+  {
+    "title": "Which tag is used for preformatted text?",
+    "answers": ["<code>", "<pre>", "<format>", "<text>"],
+    "right_answer": "<pre>"
+  },
+  {
+    "title": "Which tag is used for inline code?",
+    "answers": ["<pre>", "<script>", "<code>", "<var>"],
+    "right_answer": "<code>"
+  },
+  {
+    "title": "Which tag defines a variable in programming?",
+    "answers": ["<variable>", "<code>", "<var>", "<data>"],
+    "right_answer": "<var>"
+  },
+  {
+    "title": "Which tag defines keyboard input?",
+    "answers": ["<key>", "<kbd>", "<input>", "<type>"],
+    "right_answer": "<kbd>"
+  },
+  {
+    "title": "Which tag defines sample output from a computer program?",
+    "answers": ["<output>", "<samp>", "<result>", "<code>"],
+    "right_answer": "<samp>"
+  },
+  {
+    "title": "Which tag is used for superscript text?",
+    "answers": ["<super>", "<sup>", "<top>", "<^>"],
+    "right_answer": "<sup>"
+  },
+  {
+    "title": "Which tag is used for subscript text?",
+    "answers": ["<sub>", "<bottom>", "<low>", "<_>"],
+    "right_answer": "<sub>"
+  },
+  {
+    "title": "Which tag defines marked/highlighted text?",
+    "answers": ["<highlight>", "<mark>", "<strong>", "<em>"],
+    "right_answer": "<mark>"
+  },
+  {
+    "title": "Which tag defines a scalar measurement within a range?",
+    "answers": ["<gauge>", "<meter>", "<progress>", "<range>"],
+    "right_answer": "<meter>"
+  },
+  {
+    "title": "Which tag shows progress of a task?",
+    "answers": ["<meter>", "<progress>", "<status>", "<bar>"],
+    "right_answer": "<progress>"
+  },
+  {
+    "title": "Which attribute specifies the current value of <progress>?",
+    "answers": ["current", "value", "now", "status"],
+    "right_answer": "value"
+  },
+  {
+    "title": "Which attribute specifies the maximum value of <progress>?",
+    "answers": ["max", "total", "end", "limit"],
+    "right_answer": "max"
+  },
+  {
+    "title": "Which tag defines a dialog box or window?",
+    "answers": ["<window>", "<dialog>", "<popup>", "<modal>"],
+    "right_answer": "<dialog>"
+  },
+  {
+    "title": "Which attribute opens a <dialog> automatically?",
+    "answers": ["show", "open", "visible", "active"],
+    "right_answer": "open"
+  },
+  {
+    "title": "Which tag defines a definition term?",
+    "answers": ["<def>", "<dt>", "<term>", "<dfn>"],
+    "right_answer": "<dt>"
+  },
+  {
+    "title": "Which tag defines a definition description?",
+    "answers": ["<dd>", "<desc>", "<definition>", "<detail>"],
+    "right_answer": "<dd>"
+  },
+  {
+    "title": "Which tag is used to define a term in a description list?",
+    "answers": ["<term>", "<dt>", "<dfn>", "<dl>"],
+    "right_answer": "<dfn>"
+  },
+  {
+    "title": "Which tag creates a description list?",
+    "answers": ["<list>", "<dl>", "<dd>", "<dt>"],
+    "right_answer": "<dl>"
+  },
+  {
+    "title": "Which attribute stores custom data private to the page?",
+    "answers": ["custom", "data-*", "meta", "extra"],
+    "right_answer": "data-*"
+  },
+  {
+    "title": "Which method retrieves a data attribute value in JavaScript?",
+    "answers": ["getData()", "dataset", "attr()", "getAttribute()"],
+    "right_answer": "dataset"
+  },
+  {
+    "title": "Which attribute specifies the language of the element's content?",
+    "answers": ["lang", "language", "locale", "type"],
+    "right_answer": "lang"
+  },
+  {
+    "title": "Which attribute specifies text direction?",
+    "answers": ["direction", "dir", "align", "flow"],
+    "right_answer": "dir"
+  },
+  {
+    "title": "Which attribute improves accessibility by providing extra information?",
+    "answers": ["title", "alt", "aria-label", "All of the above"],
+    "right_answer": "All of the above"
+  },
+  {
+    "title": "Which aria attribute defines a label for screen readers?",
+    "answers": ["aria-label", "aria-desc", "aria-text", "aria-name"],
+    "right_answer": "aria-label"
+  },
+  {
+    "title": "Which role attribute defines a button?",
+    "answers": ["button", "click", "action", "control"],
+    "right_answer": "button"
+  },
+  {
+    "title": "Which attribute specifies the tab order of an element?",
+    "answers": ["order", "tab", "tabindex", "focus"],
+    "right_answer": "tabindex"
+  },
+  {
+    "title": "Which value of tabindex removes an element from tab order?",
+    "answers": ["0", "-1", "none", "false"],
+    "right_answer": "-1"
+  },
+  {
+    "title": "Which element is used for a block quotation?",
+    "answers": ["<quote>", "<block>", "<q>", "<blockquote>"],
+    "right_answer": "<blockquote>"
+  },
+  {
+    "title": "Which tag is used for a short quotation?",
+    "answers": ["<quote>", "<q>", "<blockquote>", "<cite>"],
+    "right_answer": "<q>"
+  },
+  {
+    "title": "Which tag defines the source of a quotation?",
+    "answers": ["<source>", "<ref>", "<cite>", "<author>"],
+    "right_answer": "<cite>"
+  },
+  {
+    "title": "Which tag defines an abbreviation?",
+    "answers": ["<abbr>", "<acronym>", "<short>", "<def>"],
+    "right_answer": "<abbr>"
+  },
+  {
+    "title": "Which attribute provides the full expansion of an abbreviation?",
+    "answers": ["full", "title", "expand", "long"],
+    "right_answer": "title"
+  },
+  {
+    "title": "Which tag defines contact information for the author?",
+    "answers": ["<contact>", "<info>", "<author>", "<address>"],
+    "right_answer": "<address>"
+  },
+  {
+    "title": "Which tag defines a piece of computer code?",
+    "answers": ["<script>", "<code>", "<pre>", "<var>"],
+    "right_answer": "<code>"
+  },
+  {
+    "title": "Which tag is used to represent a deleted text?",
+    "answers": ["<remove>", "<del>", "<strike>", "<cut>"],
+    "right_answer": "<del>"
+  },
+  {
+    "title": "Which tag is used to represent inserted text?",
+    "answers": ["<add>", "<new>", "<ins>", "<insert>"],
+    "right_answer": "<ins>"
+  },
+  {
+    "title": "Which tag defines small text?",
+    "answers": ["<tiny>", "<small>", "<mini>", "<sub>"],
+    "right_answer": "<small>"
+  },
+  {
+    "title": "Which tag defines emphasized text?",
+    "answers": ["<i>", "<em>", "<italic>", "<stress>"],
+    "right_answer": "<em>"
+  },
+  {
+    "title": "Which tag defines important text?",
+    "answers": ["<b>", "<important>", "<strong>", "<bold>"],
+    "right_answer": "<strong>"
+  },
+  {
+    "title": "Which HTML element is used to specify a ruby annotation (for East Asian typography)?",
+    "answers": [ "<annotation>", "<rt>", "<ruby>", "<pronounce>"],
+    "right_answer": "<ruby>"
+  },
+  {
+    "title": "Which attribute in <input> enables autocomplete suggestions?",
+    "answers": [ "suggest", "autocomplete", "hints", "predict"],
+    "right_answer": "autocomplete"
+  }
+]
